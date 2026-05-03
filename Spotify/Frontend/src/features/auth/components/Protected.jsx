@@ -4,7 +4,6 @@ import { Navigate, useNavigate } from 'react-router'
 import { useEffect } from 'react'
 
 const Protected = ({ children }) => {
-
     const {
         user, loading
     } = useAuth()

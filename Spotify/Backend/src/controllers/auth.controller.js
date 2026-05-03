@@ -4,6 +4,7 @@ const jwt = require("jsonwebtoken");
 const blacklistModel = require("../models/blacklist.model")
 const redis = require("../config/cache")
 
+
 async function registerUser(req, res) {
     const { username, email, password } = req.body;
 
